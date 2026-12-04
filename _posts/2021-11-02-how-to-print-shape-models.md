@@ -41,7 +41,7 @@ Yes! PDS SBN archives lots of shape models, and we provide OBJ versions for many
 
 NASA also makes available its own repository of 3D models, including spacecraft, solar system bodies, and digital terrain models.
 
-[NASA 3D Resources](​​https://nasa3d.arc.nasa.gov/models)
+[NASA 3D Resources](https://nasa3d.arc.nasa.gov/models)
 
 ## I have the OBJ files, now what?
 
