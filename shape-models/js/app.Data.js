@@ -109,7 +109,7 @@ app.factory('Comets', function () {
                                 fileFormat: 'PNG'
                             },
                             ios: {
-                                path: 'previews/tempel1/tempel1_2012_cart.usdz',
+                                path: 'shape-models/files/tempel1/tempel1_2012_cart.usdz',
                                 fileFormat: 'USDZ'
                             }
                         }
@@ -171,7 +171,7 @@ app.factory('Comets', function () {
                                 fileFormat: 'PNG'
                             },
                             ios: {
-                                path: 'RADAR/1998ky26.tab.usdz',
+                                path: 'shape-models/files/RADAR/1998ky26.tab.usdz',
                                 fileFormat: 'USDZ'
                             }
                         }
@@ -259,7 +259,7 @@ app.factory('Comets', function () {
                                 fileFormat: 'PNG'
                             },
                             ios: {
-                                path: 'a153591/a153591alpha.tab.usdz',
+                                path: 'shape-models/files/a153591/a153591alpha.tab.usdz',
                                 fileFormat: 'USDZ'
                             }
                         }
@@ -427,7 +427,7 @@ app.factory('Comets', function () {
                                 fileFormat: 'PNG'
                             },
                             ios: {
-                                path: Hudson.basepath + '1620geographos.tab.usdz',
+                                path: 'shape-models/files/RADAR/1620geographos.tab.usdz',
                                 fileFormat: 'USDZ'
                             }
                         }
@@ -495,11 +495,11 @@ app.factory('Comets', function () {
                 type: 'asteroid',
                 datasets: [{
                     name: '(JAXA) Hayabusa2 observations of the top-shape carbonaceous asteroid 162173 Ryugu',
-                    link: 'https://www.darts.isas.jaxa.jp/pub/hayabusa2/paper/Watanabe_2019/README.html',
+                    link: 'https://data.darts.isas.jaxa.jp/pub/hayabusa2/paper/Watanabe_2019/README.html',
                     files: {
                         data: {
                             primary: {
-                                downloadLink: 'https://www.darts.isas.jaxa.jp/pub/hayabusa2/paper/Watanabe_2019/SHAPE_SFM_3M_v20180804.obj',
+                                downloadLink: 'https://data.darts.isas.jaxa.jp/pub/hayabusa2/paper/Watanabe_2019/SHAPE_SFM_3M_v20180804.obj',
                                 fileFormat: 'OBJ'
                             },
                             derived: null
@@ -558,7 +558,7 @@ app.factory('Comets', function () {
                                 fileFormat: 'TAB'
                             },
                             derived: [{
-                                downloadLink: Hudson.basepath + '216kleopatra.tab.obj',
+                                downloadLink: 'shape-models/files/RADAR/216kleopatra.tab.obj',
                                 fileFormat: 'OBJ'
                             }]
                         },
@@ -568,8 +568,8 @@ app.factory('Comets', function () {
                                 fileFormat: 'PNG'
                             },
                             ios: {
-                                path: 'Hudson.basepath' + '216kleopatra.tab.usdz',
-                                fileformat: 'USDZ'
+                                path: 'shape-models/files/RADAR/216kleopatra.tab.usdz',
+                                fileFormat: 'USDZ'
                             }
                         }
                     }
@@ -1279,7 +1279,7 @@ app.factory('Comets', function () {
                     files: {
                         data: {
                             primary: {
-                                downloadLink: Lawrence.basepath + '',
+                                downloadLink: Lawrence.basepath + 'a276049_2002ce26_primary.obj',
                                 fileFormat: 'OBJ'
                             },
                             derived: null
@@ -1290,7 +1290,7 @@ app.factory('Comets', function () {
                                 fileFormat: 'PNG'
                             },
                             ios: {
-                                path: 'shape-models/files/usd/a276046_2002ce26_primary.usdz',
+                                path: 'shape-models/files/usd/a276049_2002ce26_primary.usdz',
                                 fileFormat: 'USDZ'
                             }
                         }
@@ -1305,7 +1305,7 @@ app.factory('Comets', function () {
                     files: {
                         data: {
                             primary: {
-                                downloadLink: Lawrence.basepath + '',
+                                downloadLink: Lawrence.basepath + 'a341843_2008ev5.obj',
                                 fileFormat: 'OBJ'
                             },
                             derived: null
@@ -1980,7 +1980,7 @@ app.factory('Satellites', function (Datasets) {
                         fileFormat: 'PNG'
                     },
                     ios: {
-                        path: 'shape-models/files/SATURN_SMALL_MOONS/s16prometheus.tab.usdz',
+                        path: 'shape-models/files/SATURN_SMALL_MOONS/prometheus_30k_plt.tab.usdz',
                         fileFormat: 'USDZ'
                     }
                 }
