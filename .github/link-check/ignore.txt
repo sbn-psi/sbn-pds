@@ -1,0 +1,12 @@
+# Links the internal link check should not report.
+#
+# One pattern per line; blank lines and lines starting with # are skipped.
+# * matches any run of characters and ? matches one character.
+#
+#   https://example.com/*          ignore a link, as written or as resolved
+#   page:resource/some_page.html   ignore every link on a built page
+#
+# Add a short comment above each entry saying why it is safe to ignore.
+
+# Copy-and-fill template whose links are placeholder text.
+page:resource/blank_template.html

@@ -6,11 +6,13 @@ on:
 
   workflow_dispatch:           # allow manual runs from the Actions tab
 
-# Needed for Pages + pushing branches
+# Needed for Pages + pushing branches; actions: read lets the link check
+# fetch the previous run's report
 permissions:
   contents: write
   pages: write
   id-token: write
+  actions: read
 
 concurrency:
   group: "pages"
@@ -26,6 +28,8 @@ jobs:
   build:
     name: Build staging & prod
     runs-on: ubuntu-latest
+    outputs:
+      link_check_slack: ${{ steps.link_check.outputs.slack_text }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -50,6 +54,52 @@ jobs:
         run: bundle exec jekyll build --config "${{ env.PROD_CONFIG }}" --destination _site_prod
         env:
           JEKYLL_ENV: production
+
+      # ----- INTERNAL LINK CHECK (report only; never blocks a deploy) -----
+      # Runs here so its report page (link-check.html) ships with the staging
+      # site. It checks the prod build, the only one with .htaccess redirects.
+      # Each step is best-effort with a short timeout: normally a few seconds,
+      # at most a few minutes if something hangs. If any step fails, the
+      # deploy goes ahead and Slack says the check did not run.
+      - name: Fetch previous link check report
+        continue-on-error: true
+        timeout-minutes: 1
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # Compare with the last run that fully deployed, so problems from a
+          # failed deploy are still reported as new. Artifacts are kept 90 days.
+          workflow="${GITHUB_WORKFLOW_REF%@*}"
+          for id in $(gh run list --repo "$GITHUB_REPOSITORY" --workflow "${workflow##*/}" \
+                        --branch "$GITHUB_REF_NAME" --status success --limit 20 \
+                        --json databaseId --jq '.[].databaseId'); do
+            [ "$id" = "$GITHUB_RUN_ID" ] && continue
+            if gh run download "$id" --repo "$GITHUB_REPOSITORY" -n link-check-report -D link-check-previous 2>/dev/null; then
+              echo "Comparing with run $id"
+              break
+            fi
+          done
+
+      - name: Check internal links
+        id: link_check
+        continue-on-error: true
+        timeout-minutes: 2
+        run: |
+          pages="https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/"
+          python3 .github/link-check/check_internal_links.py --site _site_prod --base-path /pds/ \
+            --pages-url "$pages" --previous link-check-previous/report.json \
+            --html _site_staging/link-check.html --report-url "${pages}link-check.html" \
+            --out link-check
+
+      - name: Upload link check report
+        if: always() && steps.link_check.outcome == 'success'
+        continue-on-error: true
+        timeout-minutes: 2
+        uses: actions/upload-artifact@v4
+        with:
+          name: link-check-report
+          path: link-check
+          if-no-files-found: ignore
 
       # Upload staging site for Pages deploy
       - name: Upload staging artifact for Pages
@@ -193,6 +243,10 @@ jobs:
                 text:
                   type: mrkdwn
                   text: "✅ *Site updated successfully*\n\nYour changes have been deployed to the staging site:\n<${{ steps.pages_url.outputs.url }}|View staging site>"
+              - type: section
+                text:
+                  type: mrkdwn
+                  text: ${{ needs.build.outputs.link_check_slack || '":grey_question: *Internal link check:* did not run."' }}
       
       - name: Send Slack notification (failure)
         if: steps.status.outputs.is_success == 'false'
