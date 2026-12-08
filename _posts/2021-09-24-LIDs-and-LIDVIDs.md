@@ -70,8 +70,8 @@ You use the LIDVID when you want the exact file (or collection or bundle) that w
 
 You've now learned enough about LIDs and VIDs for basic understanding, and enough to know whether you need to know more for your purposes.  To learn more about LIDs and VIDs and how to use them, here are some references:
 
-[The PDS4 Data Provider's Handbook](https://pds.nasa.gov/datastandards/documents/dph/current/PDS4_DataProvidersHandbook_1.16.0.pdf) chapter 5.
+[The PDS4 Data Provider's Handbook](https://pds.nasa.gov/data/pds4/documents/document_pds4_standards/1.26.0.0/PDS4_DPH_1.26.0.pdf) chapter 5.
 
-[PDS4 Concepts](https://pds.nasa.gov/datastandards/documents/concepts/Concepts_1.16.0.pdf) chapter 8.
+[PDS4 Concepts](https://pds.nasa.gov/data/pds4/documents/document_pds4_standards/1.26.0.0/Concepts_1.26.0.pdf) chapter 8.
 
 [PDS4 Documentation Page](https://pds.nasa.gov/datastandards/documents/) with links to all the PDS4 documentation.

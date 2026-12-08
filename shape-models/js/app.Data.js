@@ -4,7 +4,7 @@ app.factory('Comets', function () {
                 type: 'comet',
                 datasets: [{
                     name: 'Rosetta Shape Models of Comet 67P/C-G',
-                    link: 'https://pdssbn.astro.umd.edu/holdings/ro-c-multi-5-67p-shape-v2.0/dataset.html',
+                    link: 'https://pdssbn.astro.umd.edu/holdings/ro-c-multi-5-67p-shape-v2.0/dataset.shtml',
                     files: {
                         data: {
                             primary: {
@@ -33,7 +33,7 @@ app.factory('Comets', function () {
                 type: 'comet',
                 datasets: [{
                     name: 'Satdust NAVCAM 81P/Wild 2 Shape Model',
-                    link: 'https://pdssbn.astro.umd.edu/holdings/sdu-c-navcam-5-wild2-shape-model-v2.1/dataset.html',
+                    link: 'https://pdssbn.astro.umd.edu/holdings/sdu-c-navcam-5-wild2-shape-model-v2.1/dataset.shtml',
                     files: {
                         data: {
                             primary: {
@@ -91,7 +91,7 @@ app.factory('Comets', function () {
                 type: 'comet',
                 datasets: [{
                     name: 'Deep Impact/Stardust-NExT Derived Shape Model',
-                    link: 'https://pdssbn.astro.umd.edu/holdings/dif-c-hriv_its_mri-5-tempel1-shape-v2.0/dataset.html',
+                    link: 'https://pdssbn.astro.umd.edu/holdings/dif-c-hriv_its_mri-5-tempel1-shape-v2.0/dataset.shtml',
                     files: {
                         data: {
                             primary: {
@@ -518,7 +518,7 @@ app.factory('Comets', function () {
                 type: 'asteroid',
                 datasets: [{
                     name: 'Rosetta Shape Model of Asteroid Lutetia',
-                    link: 'http://pdssbn.astro.umd.edu/holdings/ro-a-osinac_osiwac-5-lutetia-shape-v1.0/dataset.html',
+                    link: 'http://pdssbn.astro.umd.edu/holdings/ro-a-osinac_osiwac-5-lutetia-shape-v1.0/dataset.shtml',
                     files: {
                         data: {
                             primary: {
@@ -696,7 +696,7 @@ app.factory('Comets', function () {
                 type: 'asteroid',
                 datasets: [{
                     name: 'Rosetta Shape Model of Asteroid Steins',
-                    link: 'https://pdssbn.astro.umd.edu/holdings/ro-a-osinac_osiwac-5-steins-shape-v1.0/dataset.html',
+                    link: 'https://pdssbn.astro.umd.edu/holdings/ro-a-osinac_osiwac-5-steins-shape-v1.0/dataset.shtml',
                     files: {
                         data: {
                             primary: {
