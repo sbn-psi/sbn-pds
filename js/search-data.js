@@ -297,7 +297,7 @@ var searchData = [{
         name: 'Stardust',
         subtitle: '5535 Annefrank',
         instruments: ['NAVCAM',],
-        url: 'http://pdssbn.astro.umd.edu/holdings/sdu-a-navcam-2-edr-annefrank-v2.0/dataset.html',
+        url: 'http://pdssbn.astro.umd.edu/holdings/sdu-a-navcam-2-edr-annefrank-v2.0/dataset.shtml',
         category: 'Mission'
     },{
         name: 'Ulysses',

@@ -56,7 +56,7 @@ Redirect 301 "/pds/resource/near/index.html" "https://arcnav.psi.edu/urn:nasa:pd
 Redirect 301 "/pds/resource/near/msiinst.html" "https://arcnav.psi.edu/urn:nasa:pds:context:instrument:msi.near"
 Redirect 301 "/pds/resource/near/nisinst.html" "https://arcnav.psi.edu/urn:nasa:pds:context:instrument:nis.near"
 Redirect 301 "/pds/resource/near/grsinst.html" "https://arcnav.psi.edu/urn:nasa:pds:context:instrument:grs.near"
-Redirect 301 "/pds/resource/near/xrsinst.html" "hhttps://arcnav.psi.edu/urn:nasa:pds:context:instrument:xrs.near"
+Redirect 301 "/pds/resource/near/xrsinst.html" "https://arcnav.psi.edu/urn:nasa:pds:context:instrument:xrs.near"
 Redirect 301 "/pds/resource/near/maginst.html" "https://arcnav.psi.edu/urn:nasa:pds:context:instrument:mag.near"
 Redirect 301 "/pds/resource/near/nlrinst.html" "https://arcnav.psi.edu/urn:nasa:pds:context:instrument:nlr.near"
 Redirect 301 "/pds/resource/near/rssinst.html" "https://arcnav.psi.edu/urn:nasa:pds:context:instrument:rss.near"
